@@ -1,10 +1,10 @@
 # About the book
 
-  * Website: http://EverythingSysadmin.com
-  * 1st edition: Published August 2001
-  * 2nd edition: Published May 2006
+* Website: http://EverythingSysadmin.com
+* 1st edition: Published August 2001
+* 2nd edition: Published May 2006
 
-  * Errata: Found a bug in the book?  Want to request a change, expansion, or clarification in future editions?  Please [file a bug](http://code.google.com/p/the-practice-books/issues/entry?template=Book%20Errata).
+* Errata: Found a bug in the book?  Want to request a change, expansion, or clarification in future editions?  Please [contact us by using the errata instructions](http://everythingsysadmin.com/books.html) for each book.
 
 # Institutions using it as a textbook
 
@@ -16,13 +16,13 @@ Institutions:
     * 2003, 2004, 2005
   * Northern College of Applied Arts & Technology, Computer Studies
     * 2004, 2006
-  * [http://faculty.cs.nku.edu/~waldenj/classes/2010/spring/cit470-001/schedule.html Northern Kentucky University, Computer Information Technology]
+  * [Northern Kentucky University, Computer Information Technology](http://faculty.cs.nku.edu/~waldenj/classes/2010/spring/cit470-001/schedule.html)
     * 2006 2007 2008 2009 2010, James Walden
-  * [https://www.os3.nl/ University of Amsterdam Master of System and Network Engineering]
+  * [University of Amsterdam Master of System and Network Engineering](https://www.os3.nl/)
     * 2006 2007 2008 2009, Jaap van Ginkel
-  * [http://www.cse.lehigh.edu/ Lehigh University Computer Science and Engineering]
-    * 2004 2006 2008 2010, [http://www.cse.lehigh.edu/~brian/course/sysadmin/ Brian Davison]
-  * [http://goanna.cs.rmit.edu.au/~gingrich RMIT (Royal Melbourne Institute of Technology) University]
+  * [Lehigh University Computer Science and Engineering](http://www.cse.lehigh.edu/)
+    * 2004 2006 2008 2010, [Brian Davison](http://www.cse.lehigh.edu/~brian/course/sysadmin/)
+  * [RMIT (Royal Melbourne Institute of Technology) University](http://goanna.cs.rmit.edu.au/~gingrich)
     * COSC1131/33 Unix Systems Administration(Linux) , 2009, 2010, Don Gingrich
 
 Slides:
