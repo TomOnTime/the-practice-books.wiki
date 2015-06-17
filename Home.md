@@ -1,8 +1,4 @@
-#summary Main Page.
-#sidebar SideBar
-
-
-= About the book =
+# About the book
 
   * Website: http://EverythingSysadmin.com
   * 1st edition: Published August 2001
@@ -10,9 +6,9 @@
 
   * Errata: Found a bug in the book?  Want to request a change, expansion, or clarification in future editions?  Please [file a bug](http://code.google.com/p/the-practice-books/issues/entry?template=Book%20Errata).
 
-= Institutions using it as a textbook =
+# Institutions using it as a textbook
 
-If you are using the book in an educational setting, [please let us know](http://code.google.com/p/the-practice-books/issues/entry?template=Message%20to%20the%20authors)!
+If you are using the book in an educational setting please let us know.  Contact info is at the [bottom of this page](http://everythingsysadmin.com/about.html).
 
 Institutions:
 
@@ -32,5 +28,5 @@ Institutions:
 Slides:
 
   * Steven Jenkins writes: "I taught two offerings of an Advanced Topics in System Administration course to graduate students (i.e., those getting an MS). Various notes, project examples, slides, etc can be obtained by contacting Steven Jenkins at gmail (no spaces in username) for a copy."
-  * James Walden writes: "I taught four offerings of an Advanced System Administration course to CIT students at NKU. Slides and labs can be found at [http://faculty.cs.nku.edu/~waldenj/classes/2010/spring/cit470-001/schedule.html](http://faculty.cs.nku.edu/~waldenj/classes/2010/spring/cit470-001/schedule.html)
-  * Brian Davison writes: "I teach a course in system administration every other year to undergrads at Lehigh. Current year slides and labs can be found at [http://www.cse.lehigh.edu/~brian/course/sysadmin/](http://www.cse.lehigh.edu/~brian/course/sysadmin/) but for a complete course you might want to look at older versions such as [http://www.cse.lehigh.edu/~brian/course/2008/sysadmin/](http://www.cse.lehigh.edu/~brian/course/2008/sysadmin/)"
+  * James Walden writes: "I taught four offerings of an Advanced System Administration course to CIT students at NKU. Slides and labs can be found at [http://faculty.cs.nku.edu/~waldenj/classes/2010/spring/cit470-001/schedule.html]
+  * Brian Davison writes: "I teach a course in system administration every other year to undergrads at Lehigh. Current year slides and labs can be found at [http://www.cse.lehigh.edu/~brian/course/sysadmin/] but for a complete course you might want to look at older versions such as [http://www.cse.lehigh.edu/~brian/course/2008/sysadmin/]"
